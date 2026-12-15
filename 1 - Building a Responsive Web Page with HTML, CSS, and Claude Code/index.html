@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Tracker</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <img src="images/book.svg" alt="" width="32" height="32">
+    <h1>Book Tracker</h1>
+  </header>
+
+  <main>
+    <section aria-label="Search">
+      <label for="search">Search books</label>
+      <input type="search" id="search" name="search" placeholder="Title or author">
+    </section>
+
+    <section class="book-list" aria-labelledby="books-heading">
+      <h2 id="books-heading">My Books</h2>
+
+      <article class="book-card">
+        <h3>To Kill a Mockingbird</h3>
+        <p>Author: Harper Lee</p>
+        <p>Status: <span class="status">Finished</span></p>
+      </article>
+
+      <article class="book-card">
+        <h3>1984</h3>
+        <p>Author: George Orwell</p>
+        <p>Status: <span class="status">Reading</span></p>
+      </article>
+
+      <article class="book-card">
+        <h3>Pride and Prejudice</h3>
+        <p>Author: Jane Austen</p>
+        <p>Status: <span class="status">Want to Read</span></p>
+      </article>
+
+      <article class="book-card">
+        <h3>The Hobbit</h3>
+        <p>Author: J.R.R. Tolkien</p>
+        <p>Status: <span class="status">Reading</span></p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Book Tracker</p>
+  </footer>
+</body>
+</html>

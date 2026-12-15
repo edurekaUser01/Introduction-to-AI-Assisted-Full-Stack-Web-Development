@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Tracker</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <img src="images/book.svg" alt="" width="32" height="32">
+    <h1>Book Tracker</h1>
+  </header>
+
+  <main>
+    <section aria-label="Search">
+      <label for="search">Search books</label>
+      <input type="search" id="search" name="search" placeholder="Title or author">
+
+      <label for="status-filter">Filter by status</label>
+      <select id="status-filter" name="status-filter">
+        <option value="all">All</option>
+        <option value="to-read">To Read</option>
+        <option value="reading">Reading</option>
+        <option value="finished">Finished</option>
+      </select>
+    </section>
+
+    <section class="book-list" aria-labelledby="books-heading">
+      <h2 id="books-heading">My Books</h2>
+
+      <div id="book-container"></div>
+
+      <p id="no-results" hidden>No books found</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Book Tracker</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
